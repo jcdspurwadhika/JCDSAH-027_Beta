@@ -66,7 +66,7 @@ Aplikasi web interaktif dibangun menggunakan **Streamlit** (`app.py`) dengan 3 f
 
 ## Business Dashboard (Tableau Public)
 
-🔗 **Link Dashboard Interaktif: "https://public.tableau.com/app/profile/elbert.joss.susantong/viz/BankMarketingCampagin/Dashboard1?publish=yes".
+🔗 **Link Dashboard Interaktif: https://public.tableau.com/app/profile/elbert.joss.susantong/viz/BankMarketingCampagin/Dashboard1?publish=yes.
 
 ### 1. Business Goal Alignment
 - **Stakeholder Utama:** *Head of Retail Banking*, *Marketing Campaign Manager*, dan *Telemarketing Operations Lead*.
