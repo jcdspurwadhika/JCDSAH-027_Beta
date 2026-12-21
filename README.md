@@ -64,7 +64,7 @@ Aplikasi web interaktif dibangun menggunakan **Streamlit** (`app.py`) dengan 3 f
 
 ---
 
-## 📊 Business Dashboard (Tableau Public)
+## Business Dashboard (Tableau Public)
 
 🔗 **Link Dashboard Interaktif: "https://public.tableau.com/app/profile/elbert.joss.susantong/viz/BankMarketingCampagin/Dashboard1?publish=yes".
 
